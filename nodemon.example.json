@@ -1,0 +1,6 @@
+{
+  "env": {
+    "MONGO_ATLAS_PW": "your-mongodb-atlas-password",
+    "JWT_KEY": "a-long-random-string"
+  }
+}
